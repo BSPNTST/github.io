@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BSPNTST — Website & Web App Security Audits, Penetration Testing</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="scan-bg"></canvas>
+<div class="grain"></div>
+
+<!-- ===== NAV ===== -->
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-logo">BSPNTST<span class="cursor-blink">_</span></a>
+    <nav class="nav-links">
+      <a href="#log">Incident Log</a>
+      <a href="#skills">Arsenal</a>
+      <a href="#proof">Track Record</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-status">
+      <span class="dot"></span> SESSION ACTIVE
+    </div>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="top">
+  <div class="hero-grid">
+    <div class="hero-text">
+      <p class="eyebrow">// access_report.log</p>
+      <h1 class="glitch-wrap">
+        <span class="glitch" data-text="We break in,">We break in,</span><br>
+        <span class="glitch accent" data-text="so no one else can.">so no one else can.</span>
+      </h1>
+      <p class="hero-sub">
+        BSPNTST is an offensive security firm focused on web applications and
+        websites. We run security audits and penetration tests that find the gaps
+        before someone who won't leave a report finds them first — only an invoice
+        for ransom.
+      </p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-primary">Request a security audit</a>
+        <a href="#log" class="btn btn-ghost">See the process ↓</a>
+      </div>
+    </div>
+
+    <div class="hero-terminal">
+      <div class="terminal-chrome">
+        <div class="terminal-dots"><span></span><span></span><span></span></div>
+        <div class="terminal-title">root@bspntst:~/recon</div>
+      </div>
+      <div class="terminal-body" id="terminal-body">
+        <div class="terminal-line" id="terminal-output"></div>
+        <div class="terminal-line terminal-prompt-line">
+          <span class="terminal-prompt">bspntst@recon:~$</span>
+          <span class="terminal-typed-cursor">▌</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll-hint">scroll</div>
+</section>
+
+<!-- ===== INCIDENT LOG (process as timeline) ===== -->
+<section class="log" id="log">
+  <div class="section-head">
+    <p class="eyebrow">// methodology</p>
+    <h2>Every security audit is a log, not a guess</h2>
+    <p class="section-sub">Four phases, one web application audit, zero guesswork. This is the path we run from first scan to closed vulnerability.</p>
+  </div>
+
+  <ol class="log-list">
+    <li class="log-entry" data-ts="00:00:01">
+      <div class="log-meta">
+        <span class="log-time">00:00:01</span>
+        <span class="log-tag tag-info">RECON</span>
+      </div>
+      <h3>Website & app reconnaissance</h3>
+      <p>We map the attack surface of your website or web app: subdomains, open ports, frameworks, public-source exposure. No serious audit starts without this.</p>
+    </li>
+    <li class="log-entry" data-ts="00:14:22">
+      <div class="log-meta">
+        <span class="log-time">00:14:22</span>
+        <span class="log-tag tag-warn">SCAN</span>
+      </div>
+      <h3>Vulnerability audit</h3>
+      <p>We audit configurations, permissions, application logic and APIs — not just known CVEs, but the flaws no automated scanner will ever catch.</p>
+    </li>
+    <li class="log-entry" data-ts="00:41:09">
+      <div class="log-meta">
+        <span class="log-time">00:41:09</span>
+        <span class="log-tag tag-crit">EXPLOIT</span>
+      </div>
+      <h3>Controlled penetration testing</h3>
+      <p>We confirm real-world impact within a safe, bounded scope on your live site or staging environment — zero risk to production, full documentation of every step.</p>
+    </li>
+    <li class="log-entry" data-ts="01:02:47">
+      <div class="log-meta">
+        <span class="log-time">01:02:47</span>
+        <span class="log-tag tag-ok">REPORT</span>
+      </div>
+      <h3>Audit report & remediation</h3>
+      <p>We deliver a full audit report: business risk, proof of concept, and a clear remediation path — then return for retest to confirm the fix holds.</p>
+    </li>
+  </ol>
+</section>
+
+<!-- ===== ARSENAL / SKILLS ===== -->
+<section class="skills" id="skills">
+  <div class="section-head">
+    <p class="eyebrow">// arsenal --list</p>
+    <h2>What our audits cover</h2>
+    <p class="section-sub">The disciplines we run every website and web application audit on.</p>
+  </div>
+
+  <div class="skills-grid">
+    <div class="skill-card">
+      <div class="skill-bar"><div class="skill-fill" style="--pct:95%"></div></div>
+      <div class="skill-row"><span>Web Application Pentesting</span><span class="skill-pct">95%</span></div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-bar"><div class="skill-fill" style="--pct:90%"></div></div>
+      <div class="skill-row"><span>Website Security Audits</span><span class="skill-pct">90%</span></div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-bar"><div class="skill-fill" style="--pct:80%"></div></div>
+      <div class="skill-row"><span>Social Engineering</span><span class="skill-pct">80%</span></div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-bar"><div class="skill-fill" style="--pct:92%"></div></div>
+      <div class="skill-row"><span>API Security Audits</span><span class="skill-pct">92%</span></div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-bar"><div class="skill-fill" style="--pct:75%"></div></div>
+      <div class="skill-row"><span>Post-Breach Forensics</span><span class="skill-pct">75%</span></div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-bar"><div class="skill-fill" style="--pct:85%"></div></div>
+      <div class="skill-row"><span>CMS & Hosting Hardening</span><span class="skill-pct">85%</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TRACK RECORD / STATS ===== -->
+<section class="proof" id="proof">
+  <div class="proof-grid">
+    <div class="proof-stat">
+      <span class="proof-number" data-target="142">0</span>
+      <span class="proof-label">website & web app audits delivered</span>
+    </div>
+    <div class="proof-stat">
+      <span class="proof-number" data-target="317">0</span>
+      <span class="proof-label">critical findings reported</span>
+    </div>
+    <div class="proof-stat">
+      <span class="proof-number" data-target="0">0</span>
+      <span class="proof-label">client records ever leaked</span>
+    </div>
+    <div class="proof-stat">
+      <span class="proof-number" data-target="48">0</span>
+      <span class="proof-label">h average time to first audit report</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="contact" id="contact">
+  <div class="contact-inner">
+    <p class="eyebrow">// get_in_touch.sh</p>
+    <h2>Got a website or web app worth auditing?</h2>
+    <p class="section-sub">Tell us what needs testing. We respond within 24h, scope the audit together, and touch nothing without your written authorization.</p>
+
+    <form class="contact-form" id="contact-form">
+      <div class="field">
+        <label for="name">Name / company</label>
+        <input type="text" id="name" name="name" placeholder="Who should we address the audit report to?" required>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@company.com" required>
+      </div>
+      <div class="field">
+        <label for="message">Scope / description</label>
+        <textarea id="message" name="message" rows="4" placeholder="e.g. website + API, ~30 endpoints, WordPress backend..." required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary btn-wide">
+        <span class="btn-label">Submit audit request</span>
+      </button>
+      <p class="form-status" id="form-status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>© 2026 BSPNTST. All security audits and penetration tests run strictly under signed client authorization.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
